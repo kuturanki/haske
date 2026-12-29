@@ -1,0 +1,30 @@
+@font-face{font-family:"Tilt Neon";src:url(f/tilt-neon.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Fira Sans Extra Condensed";font-weight:400;src:url(f/fira-latin-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Fira Sans Extra Condensed";font-weight:600;src:url(f/fira-latin-600.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--night:#120d18;--card:#1f1826;--paper:#fff3df;--soft:#cdbfb3;--lamp:#ffb35c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--paper);font:400 1.25rem/1.55 "Fira Sans Extra Condensed",system-ui,sans-serif}
+a{color:var(--lamp);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid var(--lamp);outline-offset:3px;border-radius:4px}
+h1,.name{font:400 clamp(4rem,17vw,8rem)/1 "Tilt Neon",system-ui,sans-serif;margin:0;color:#fff1d6;text-shadow:0 0 .06em #ffc27a,0 0 .28em #ff8a2ecc,0 0 .7em #ff7a1a66}
+h2{font-weight:600;font-size:1.9rem;line-height:1.2;margin:0 0 .6rem}
+h3{font-weight:600;font-size:1.3rem;line-height:1.3;margin:1.6rem 0 .2rem}
+p{margin:.3rem 0 .8rem;max-width:38em}
+header.big{position:relative;min-height:min(88vh,46rem);display:flex;align-items:flex-end;background:url(train.jpg) 50% 38%/cover no-repeat}
+header.big::before{content:"";position:absolute;inset:0;background:linear-gradient(#120d1800 35%,#120d18e0 82%,#120d18)}
+header.big>div{position:relative}
+.wrap{width:100%;max-width:46rem;margin:0 auto;padding:0 1.25rem}
+header.big .wrap{padding-bottom:1.5rem}
+header.big p{font-size:1.45rem;line-height:1.35;max-width:22em}
+main section{padding:2rem 0}
+.mail{display:inline-block;margin:.4rem 0;padding:.7rem 1.2rem;border-radius:2rem;background:var(--lamp);color:#1b1220;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.mail:hover{background:#ffc47e}
+.soft{color:var(--soft)}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:1rem}
+footer{border-top:1px solid #ffffff1c;margin-top:1.5rem;padding:1.4rem 0 2.6rem;color:var(--soft);font-size:1.1rem}
+nav.top{padding:1.2rem 0 0}
+nav.top a{font:400 2.4rem/1 "Tilt Neon",system-ui,sans-serif;text-decoration:none;color:#fff1d6;text-shadow:0 0 .28em #ff8a2ecc}
+article h1{font:600 clamp(2.2rem,8vw,3rem)/1.15 "Fira Sans Extra Condensed",system-ui,sans-serif;text-shadow:none;color:var(--paper);margin:1.6rem 0 .3rem}
+article h2{font-size:1.5rem;margin-top:1.8rem}
